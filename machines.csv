@@ -1,0 +1,21 @@
+machine_id,machine_type,plant_zone,install_year,vendor
+MCH-101,Injection Molder,Zone-B (Pimpri),2022,Siemens
+MCH-102,Robotic Welder,Zone-A (Chakan),2021,Siemens
+MCH-103,CNC Lathe,Zone-B (Pimpri),2018,Bosch Rexroth
+MCH-104,Injection Molder,Zone-B (Pimpri),2019,Siemens
+MCH-105,Injection Molder,Zone-B (Pimpri),2022,Bosch Rexroth
+MCH-106,Robotic Welder,Zone-B (Pimpri),2019,Siemens
+MCH-107,CNC Lathe,Zone-A (Chakan),2023,Bharat Forge Tech
+MCH-108,CNC Lathe,Zone-A (Chakan),2016,Bharat Forge Tech
+MCH-109,Injection Molder,Zone-B (Pimpri),2018,Fanuc
+MCH-110,Hydraulic Press,Zone-B (Pimpri),2020,Bharat Forge Tech
+MCH-111,Injection Molder,Zone-A (Chakan),2018,Fanuc
+MCH-112,Injection Molder,Zone-A (Chakan),2022,Bharat Forge Tech
+MCH-113,Injection Molder,Zone-A (Chakan),2020,Bosch Rexroth
+MCH-114,Injection Molder,Zone-C (Ranjangaon),2016,Bharat Forge Tech
+MCH-115,Robotic Welder,Zone-C (Ranjangaon),2022,Fanuc
+MCH-116,CNC Lathe,Zone-C (Ranjangaon),2017,Fanuc
+MCH-117,Robotic Welder,Zone-B (Pimpri),2019,Siemens
+MCH-118,Robotic Welder,Zone-C (Ranjangaon),2016,Bosch Rexroth
+MCH-119,Robotic Welder,Zone-B (Pimpri),2019,Bharat Forge Tech
+MCH-120,Injection Molder,Zone-B (Pimpri),2021,Siemens
